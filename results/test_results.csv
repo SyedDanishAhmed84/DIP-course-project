@@ -1,0 +1,4 @@
+Method,TP,TN,FP,FN,Accuracy,Precision,Recall,F1,FalseAlarmRate,ms_per_image
+Baseline (default params),55,28,8,5,0.8646,0.873,0.9167,0.8943,0.2222,8.1
+Baseline tuned on val,53,32,4,7,0.8854,0.9298,0.8833,0.906,0.1111,7.6
+Improved (CLAHE + texture) tuned on val,55,31,5,5,0.8958,0.9167,0.9167,0.9167,0.1389,14.1

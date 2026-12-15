@@ -1,0 +1,34 @@
+{
+  "Baseline (default params)": {
+    "h_lo": 0,
+    "h_hi": 35,
+    "s_min": 70,
+    "v_min": 180,
+    "use_ycc": true,
+    "kernel": 5,
+    "min_area": 150,
+    "min_pct": 0.5
+  },
+  "Baseline tuned on val": {
+    "h_lo": 0,
+    "h_hi": 35,
+    "s_min": 50,
+    "v_min": 180,
+    "use_ycc": true,
+    "kernel": 5,
+    "min_area": 150,
+    "min_pct": 2.0
+  },
+  "Improved (CLAHE + texture) tuned on val": {
+    "h_lo": 0,
+    "h_hi": 35,
+    "s_min": 70,
+    "v_min": 210,
+    "use_ycc": true,
+    "kernel": 5,
+    "min_area": 150,
+    "min_pct": 0.5,
+    "texture_thr": 15,
+    "pre": "clahe"
+  }
+}

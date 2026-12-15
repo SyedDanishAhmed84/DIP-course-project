@@ -1,0 +1,9 @@
+Condition,Method,Accuracy,F1,FalseAlarmRate
+none,Baseline tuned on val,0.885,0.906,0.111
+none,Improved (CLAHE + texture) tuned on val,0.896,0.917,0.139
+darker (gamma 2.0),Baseline tuned on val,0.812,0.827,0.028
+darker (gamma 2.0),Improved (CLAHE + texture) tuned on val,0.885,0.906,0.111
+noise (sigma 25),Baseline tuned on val,0.75,0.755,0.028
+noise (sigma 25),Improved (CLAHE + texture) tuned on val,0.771,0.78,0.028
+blur (k=9),Baseline tuned on val,0.844,0.876,0.222
+blur (k=9),Improved (CLAHE + texture) tuned on val,0.896,0.917,0.139

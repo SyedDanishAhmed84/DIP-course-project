@@ -1,0 +1,8 @@
+streamlit>=1.33
+opencv-python-headless
+numpy
+matplotlib
+pillow
+pandas
+# optional, only for the YOLO tab:
+# ultralytics
