@@ -1,18 +1,3 @@
-"""
-run_experiments.py - reproducible testing for Stage 2, 4 and 5 of the project brief.
-
-  python run_experiments.py                    # uses ./dataset/{fire,non_fire}
-  python run_experiments.py --dataset path --seed 42
-
-What it does (all numbers are computed from YOUR dataset - nothing is hard-coded):
-  1. Stratified split into train / val / test (70/15/15) -> results/splits.csv
-     (the classical method has no training, so 'train' is only used for YOLO later)
-  2. Baseline detector with default parameters -> test metrics
-  3. Parameter tuning on the VALIDATION set only (grid search), reported on TEST
-  4. Improved detector (CLAHE pre-processing + texture filter) tuned on VALIDATION, reported on TEST
-  5. Robustness test: darker / noisier / blurrier test images (baseline vs improved)
-  6. Timing (ms per image), confusion matrices, failure-case images, CSV + PNG outputs in results/
-"""
 import argparse, itertools, json, os, time
 import cv2, numpy as np, pandas as pd
 import matplotlib
