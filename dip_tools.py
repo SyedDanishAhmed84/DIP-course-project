@@ -1,11 +1,3 @@
-"""
-dip_tools.py
-Core Digital Image Processing functions for the Fire Detection project.
-ECE430 - Digital Image Processing, UIT University.
-
-All functions work on NumPy arrays. Colour images are RGB uint8 (H, W, 3),
-grayscale images are uint8 (H, W).
-"""
 import os
 import cv2
 import numpy as np
